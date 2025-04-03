@@ -15,11 +15,15 @@ Data quality check using FastQC
 - Step 2:
 Genome Assembly using repeat masker
 
-| Step | Date | Time
+| Step | Date | Time | Software/Tools
 | - | - | - |
-| Data quality check using FastQC | | |
-| Genome Assembly using repeat masker | | 2h |
-| Gene Annotation | | |
-| Assembly quality assessment with Busco | | |
-| Differential Expression with featureCounts | | |
+| Data collection and organization | | | |
+| Data quality check using FastQC | | | FastQC |
+| Genome DNA Assembly | | 2h | Pilon, RepeatMasker |
+| Assembly quality assessment with Busco and Quast| | |
+| Gene Annotation | | | BRAKER |
+| Binning with Metabat | | | Metabat |
+| Differential Expression with featureCounts | | | Blastn |
+| Mapping Allignment | | | BWA |
+| Genome Assembly Scaffolding | | 1.5 h | Yahs |
 
