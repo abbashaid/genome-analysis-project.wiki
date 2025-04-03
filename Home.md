@@ -15,8 +15,8 @@ Data quality check using FastQC
 - Step 2:
 Genome Assembly using repeat masker
 
-| Step | Date | Time | Software/Tools
-| - | - | - |
+| Step | Date | Time | Software/Tools |
+| - | - | - | -  |
 | Data collection and organization | | | |
 | Data quality check using FastQC | | | FastQC |
 | Genome DNA Assembly | | 2h | Pilon, RepeatMasker |
