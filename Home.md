@@ -11,9 +11,9 @@ Chromosome-level genome assembly of Niphotrichum japonicum provides new insights
 | Genome DNA Polishing with Illumina Reads	| 10/4 | 15h | Pilon |
 | Genome DNA Assembly Quality Assessment		| 10/4 | 15h | RepeatMasker |
 | Assembly quality assessment with Busco and Quast	| 10/4 | 0.75 h|
-| Structural and functional annotation			| 24/4 | 2 h | eggNOGmapper  |
-| Mapping Alignment 					| 24/4 | 1 h | BWA |
 | Genome Assembly Scaffolding 				| 27/4 | 1.5 h | Yahs |
+| Structural and functional annotation			| 24/4 | 2 h | eggNOGmapper  |
+| RNA Mapping Alignment 				| 24/4 | 1 h | BWA |
 | Protein Clustering 					| 28/4 | 1.5 h |  Orthofinder |
 | Differential Expression with featureCounts 		| 19/5 | 14 h |
 | Compiling Results on to the Wiki Page			| 25/5 | 6 h |   |
