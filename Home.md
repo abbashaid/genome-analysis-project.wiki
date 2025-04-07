@@ -7,13 +7,15 @@ Chromosome-level genome assembly of Niphotrichum japonicum provides new insights
 | - | - | - | -  |
 | Data collection and organization 			| 09/4 | 1h | |
 | Data quality Control					| 09/4 | 2.5 h | FastQC + Trimmomatic |
-| Genome DNA Assembly	  				| 10/4 | 15h | Pilon, RepeatMasker |
+| Genome DNA Assembly	  				| 10/4 | 15h | Flye |
+| Genome DNA Polishing with Illumina Reads	| 10/4 | 15h | Pilon |
+| Genome DNA Assembly Quality Assessment		| 10/4 | 15h | Pilon, RepeatMasker |
 | Assembly quality assessment with Busco and Quast	| 10/4 | 0.75 h|
-| Differential Expression with featureCounts 		| 19/5 | 14 h |
 | Structural and functional annotation			| 24/4 | 2 h | eggNOGmapper  |
 | Mapping Alignment 					| 24/4 | 1 h | BWA |
 | Genome Assembly Scaffolding 				| 27/4 | 1.5 h | Yahs |
 | Protein Clustering 					| 28/4 | 1.5 h |  Orthofinder |
+| Differential Expression with featureCounts 		| 19/5 | 14 h |
 | Compiling Results on to the Wiki Page			| 25/5 | 6 h |   |
 
 ### Data Quality Control
