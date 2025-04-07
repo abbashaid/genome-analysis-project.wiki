@@ -6,7 +6,7 @@ Chromosome-level genome assembly of Niphotrichum japonicum provides new insights
 | Step 							| Day  | Time | Software/Tools |
 | - | - | - | -  |
 | Data collection and organization 			| 09/4 | 1h | |
-| Data quality Control					| 09/4 | 2.5 h | FastQC + Trimmomatic |
+| Data quality Control					| 09/4 | 3 h | FastQC + Trimmomatic |
 | Genome DNA Assembly	  				| 10/4 | 15h | Flye |
 | Genome DNA Polishing with Illumina Reads	| 10/4 | 15h | Pilon |
 | Genome DNA Assembly Quality Assessment		| 10/4 | 15h | RepeatMasker |
