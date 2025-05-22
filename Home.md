@@ -25,6 +25,13 @@ We will load chromosome 3 and check quality with FastQC, trim it, and then check
 ### Protein Clustering
 Clustered the proteomes of N. japonicum with those of the other 10 published moss genomes (i.e., S. magellanicum, Sphagnum fallax, P. patens, S. caninervis, Ceratodon purpureus, Pohlia nutans, Fontinalis antipyretica, Entodon seductrix, Hypnum curvifolium, and Calohypnum plumiforme)
 
+## Methodology
+### Assembly
+#### Quality Control
+The nanopore long reads were evaluated using Fast QC.
+![image](https://github.com/user-attachments/assets/67fa9318-cb4f-471c-a4ea-a1b6acb25451)
+
+
 ## Results
 
 ### Assembly Quality Evaluation
