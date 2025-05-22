@@ -1,5 +1,5 @@
 #### Quality Control
-The illumina short reads were evaluated using Fast QC. Note this was ran for both forward and reverse sequence reads, but as they gave similar results we would be using only the quality evaluation of the reverse reads.
+The illumina short reads were evaluated using Fast QC. Note this was ran for both forward and reverse sequence reads, but as they gave similar results only the quality evaluation of the reverse reads are shown.
 ##### Per Base Sequence Quality 
 ![image](https://github.com/user-attachments/assets/67fa9318-cb4f-471c-a4ea-a1b6acb25451)
 The Perbase sequence quality was reliable as we can see from the flat high quality plot above where the median phed scores are all above 30th percentile for all bases, which is typical for short reads. There is a drop in median scores and increase in variablility at the 3' end, but that is expected in illumina reads.
