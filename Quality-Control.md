@@ -1,5 +1,3 @@
-## Methodology
-### Assembly
 #### Quality Control
 The illumina short reads were evaluated using Fast QC. Note this was ran for both forward and reverse sequence reads, but as they gave similar results we would be using only the quality evaluation of the reverse reads.
 ##### Per Base Sequence Quality 
