@@ -19,7 +19,7 @@ The longest contig size of 4.65 Mb and high N50 size of 2 Mb indicates a strong 
 The short illumina reads were then used to polish the genome assembly from the nanopore reads. The reads were mapped onto the reference genome using the BWA aligner, and then polished through Pilon.  Illumina sequencing provides short reads (typically 50–300 bp) with very high base accuracy (error rates usually <0.1%). These reads are ideal for correcting small-scale errors like single nucleotide mismatches on the nanopore genome assembly, which has a high error rate due to the limitations of the long-read sequencing technology Oxford Nanopore.
 
 ### Assembly Quality Evaluation with BUSCO and Quast
-The Assembly was then evaluated using busco and quast. 
+The Assembly was then evaluated using BUSCO with the Viridiplantae lineage as it was also used in the original paper
 
 |   Result                           | Value | Percentage |
 |------------------------------------|-------|------------|
@@ -30,13 +30,7 @@ The Assembly was then evaluated using busco and quast.
 |Fragmented BUSCOs (F)               |      1| 0.2%       |
 |Missing BUSCOs (M)                  |    381| 89.7%      |
 
-Assembly Statistics:
-        48      Number of scaffolds
-        48      Number of contigs
-        16992090        Total length
-        0.000%  Percent gaps
-        2 MB    Scaffold N50
-        2 MB    Contigs N50
+The complete busco percentage appears to be really low possibly due to poor quality reads.
 ### Assembly Statistics
 
 |   Statistic        | Value   | 
@@ -47,3 +41,5 @@ Assembly Statistics:
 |Percent gaps        | 0.000%  |
 |Scaffold N50        |  2 MB   |
 |Contigs N50         |  2 MB   |
+
+The total length of ~17 Mb appears to be highly small for a plant genome. The scaffold continuity is good but not meaningful if the content is still not complete. The low number of contigs identifies the assembly as contiguous. No percentage gaps present in the assembly implies no scaffolding.
