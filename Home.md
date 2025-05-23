@@ -19,11 +19,5 @@ Chromosome-level genome assembly of Niphotrichum japonicum provides new insights
 | Differential Expression with featureCounts 		| 19/5 | 14 h | featureCounts |
 | Compiling Results on to the Wiki Page			| 25/5 | 6 h |   |
 
-### Data Quality Control
-We will load chromosome 3 and check quality with FastQC, trim it, and then check its quality again using FastQC
-
-### Protein Clustering
-Clustered the proteomes of N. japonicum with those of the other 10 published moss genomes (i.e., S. magellanicum, Sphagnum fallax, P. patens, S. caninervis, Ceratodon purpureus, Pohlia nutans, Fontinalis antipyretica, Entodon seductrix, Hypnum curvifolium, and Calohypnum plumiforme)
-
 ## Reference
 Zhou, X., Peng, T., Zeng, Y., Cai, Y., Zuo, Q., Zhang, L., Dong, S., & Liu, Y. 2023. Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses. Frontiers in Plant Science 14: 1271357; https://doi.org/10.3389/fpls.2023.1271357
