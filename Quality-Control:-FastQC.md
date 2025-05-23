@@ -28,3 +28,5 @@ The distribution of sequence lengths shows that vast majority of all reads are 1
 ![image](https://github.com/user-attachments/assets/8348cbbb-1cc0-4300-a0aa-946458c37b16)
 From the flat line at 0 in the adapter content plot, we can safetly say that the there are no detectable adapter contaminations in the reads.
 
+### Corrections using Trimmomatic
+Slight corrections after evaluating the quality were made using trimmomatic in pair end mode, to maintain pair relationship in the illumina reads. The first 15 bases of the illumina reads, which had sequence content imbalance were promptly removed. Moreover a minimum length filter was applied to remove the odd sequences that were shorter than 139 base pairs to ensure read length consistency and preventing short, potentially low-quality reads from contaminating downstream analysis.
