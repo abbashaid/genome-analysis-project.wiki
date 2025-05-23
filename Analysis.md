@@ -37,5 +37,5 @@ Interestingly, there are more **downregulated genes** than upregulated ones. Yet
 ## Volcano Plot
 
 ![image](https://github.com/user-attachments/assets/c117e044-95ad-4153-89dc-90d4cbf02cef)
-The x-axis in the volcano plot shows the log fold 2 change (the magnitude of expression difference between the two conditions). The y-axis on the other hand shows the -log10 adjusted p values (statistical significance of the values). The plot shows a significant number of genes with a high expression level
+The x-axis in the volcano plot shows the log fold 2 change (the magnitude of expression difference between the two conditions). The y-axis on the other hand shows the -log10 adjusted p values (statistical significance of the values). The plot shows a significant number of genes with a high expression level. The symmetric distribution of points suggests that the numbers of up- and down-regulated genes are similar, which validates our finding from the previous. However, upregulating genes do appear to have a with higher statistical significance event to its counterpart. Furthermore, the presence of extreme fold changes (±10 log2) indicates some genes show massive expression differences between conditions.
 
