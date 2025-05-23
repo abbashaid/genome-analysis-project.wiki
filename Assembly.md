@@ -30,10 +30,20 @@ The Assembly was then evaluated using busco and quast.
 |Fragmented BUSCOs (F)               |      1| 0.2%       |
 |Missing BUSCOs (M)                  |    381| 89.7%      |
 
-C:10.1%[S:8.7%,D:1.4%],F:0.2%,M:89.7%,n:425
-        43      Complete BUSCOs (C)
-        37      Complete and single-copy BUSCOs (S)
-        6       Complete and duplicated BUSCOs (D)
-        1       Fragmented BUSCOs (F)
-        381     Missing BUSCOs (M)
-        425     Total BUSCO groups searched
+Assembly Statistics:
+        48      Number of scaffolds
+        48      Number of contigs
+        16992090        Total length
+        0.000%  Percent gaps
+        2 MB    Scaffold N50
+        2 MB    Contigs N50
+### Assembly Statistics
+
+|   Statistic        | Value   | 
+|--------------------|---------|
+|Number of scaffolds | 48      |
+|Number of contigs   |     48  |
+|Total length        | 16992090|
+|Percent gaps        | 0.000%  |
+|Scaffold N50        |  2 MB   |
+|Contigs N50         |  2 MB   |
