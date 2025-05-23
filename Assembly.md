@@ -19,8 +19,9 @@ The longest contig size of 4.65 Mb and high N50 size of 2 Mb indicates a strong 
 The short illumina reads were then used to polish the genome assembly from the nanopore reads. The reads were mapped onto the reference genome using the BWA aligner, and then polished through Pilon.  Illumina sequencing provides short reads (typically 50–300 bp) with very high base accuracy (error rates usually <0.1%). These reads are ideal for correcting small-scale errors like single nucleotide mismatches on the nanopore genome assembly, which has a high error rate due to the limitations of the long-read sequencing technology Oxford Nanopore.
 
 ### Assembly Quality Evaluation with BUSCO and Quast
+#### BUSCO
 The Assembly was then evaluated using BUSCO with the Viridiplantae lineage as it was also used in the original paper
-
+##### Result
 |   Result                           | Value | Percentage |
 |------------------------------------|-------|------------|
 |Total BUSCO groups searched         | 425   | -          |
@@ -31,7 +32,8 @@ The Assembly was then evaluated using BUSCO with the Viridiplantae lineage as it
 |Missing BUSCOs (M)                  |    381| 89.7%      |
 
 The complete busco percentage appears to be really low possibly due to poor quality reads.
-### Assembly Statistics
+
+##### Assembly Statistics
 
 |   Statistic        | Value   | 
 |--------------------|---------|
@@ -43,3 +45,16 @@ The complete busco percentage appears to be really low possibly due to poor qual
 |Contigs N50         |  2 MB   |
 
 The total length of ~17 Mb appears to be highly small for a plant genome. The scaffold continuity is good but not meaningful if the content is still not complete. The low number of contigs identifies the assembly as contiguous. No percentage gaps present in the assembly implies no scaffolding.
+
+#### QUAST
+
+|   Statistic        | Value   | 
+|-------------------|----------|
+|Total length       | 16992090   |
+|contigs (>= 0 bp)  | 48 |
+|Number of contigs  | 48  |
+|Largest contig     | 4655380|
+|N50                | 2073012    |
+|N75                | 1264877 |
+| L50               | 3 |
+|GC (%)             |  41.93   |
