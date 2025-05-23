@@ -1,18 +1,35 @@
 ## Repeat Masking
 
-Before annotation, soft masking was applied to repetitive sequences using the tool RepeatMasker. This step is important because many repeats resemble gene sequences. Without masking, these repetitive regions may be mistaken for real genes during annotation, leading to the misannotation of gene structures.
+Before annotation, **soft masking** was applied to repetitive sequences using **RepeatMasker**. This step is crucial because many repetitive elements resemble gene sequences. Without masking, these regions might be misidentified as genes during annotation, leading to erroneous gene predictions.
+
+---
 
 ## Structural and Functional Annotation
 
-RNA was mapped onto the genome for three heat treated samples and three control samples using ´hitstat2´. Then structural Annotation was performed using `Braker2`, and functional annotation was done by using `eggNOGmapper`
+RNA sequencing data from **three heat-treated samples** and **three control samples** were mapped to the genome using `hitstat2`. Structural annotation was then performed using `BRAKER2`, while **functional annotation** was carried out with `eggNOG-mapper`.
 
-## Differential Expression
+---
 
-After obtaining the annotations, the number of genes expressed for each sample were counted through ´featureCounts´. This was then analysed via `pydeseq2´ a python wrapper for `DESeq2` (Note: this was done because I was facing some library issues with R on my computer). The results are as follows mentioned below.
+## Differential Expression Analysis
 
-![image](https://github.com/user-attachments/assets/417a68dc-5d49-40dd-9660-7678a00cc768)
-![image](https://github.com/user-attachments/assets/5d2d2228-0e50-4b5f-87a3-38bb2422bfd4)
+Following annotation, the number of genes expressed in each sample was quantified using `featureCounts`. Differential expression analysis was then performed using `PyDESeq2`, a Python wrapper for `DESeq2`.  
+> *Note: PyDESeq2 was used due to library compatibility issues with R on my system.*
 
-The figure is a MA plot where each gene is plotted as per the mean normalised count on a logarithmic scale and shrunken log 2 fold change. The genes are classified and colored in differential expression categories by the level of Log2 Fold change, where higher than 1 value is considered upregulated and higher than 2 is considered highly upregulated and vice versa for down regulation towards negative values, while the rest of the values are deemed as a low fold change. Also any value with an FDR greater than 0.1 is considered not significant.
+---
 
-From the plot we observe that most of the values are clustered around the log2FC=0 line, indicating no or low differential expression. Also the majority of the genes are not significant as seen in the table count below the figure. However, there are a subset of genes that are highly expressed in both as upregulation and downregulation. From the table count we can see that there are more downregulation genes than upregulation genes, but there is the same of highly expressed genes for both up and down regulation. Moreover, moving to the right on the x-axis (higher expression), we find the variability in log2FC to generally decrease, which is expected due to more stable estimates at higher counts. 
+### MA Plot Analysis
+
+![MA Plot 1](https://github.com/user-attachments/assets/417a68dc-5d49-40dd-9660-7678a00cc768)  
+![MA Plot 2](https://github.com/user-attachments/assets/5d2d2228-0e50-4b5f-87a3-38bb2422bfd4)
+
+The figures above show **MA plots**, where each point represents a gene. The x-axis shows the mean normalized count (on a logarithmic scale), while the y-axis shows the **shrunken log₂ fold change** in expression. Genes are categorized based on their fold change:
+
+- **Log₂FC > 2**: Highly upregulated  
+- **Log₂FC > 1**: Moderately upregulated  
+- **Log₂FC < -1**: Moderately downregulated  
+- **Log₂FC < -2**: Highly downregulated  
+- Values with **FDR > 0.1** are considered **not significant**
+
+Most genes cluster around the log₂FC = 0 line, indicating **low or no differential expression**. The majority are **not significantly differentially expressed**, as reflected in the summary table below the plot. However, a subset of genes shows significant up- or downregulation.
+
+Interestingly, there are more **downregulated genes** than upregulated ones. Yet, the number of **highly expressed** genes (Log₂FC > 2 or < -2) is roughly equal in both directions. Additionally, moving to the right on the x-axis (higher expression levels), the **variability in log₂FC decreases**, as expected due to more stable expression estimates at higher counts.
