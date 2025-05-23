@@ -20,3 +20,4 @@ The short illumina reads were then used to polish the genome assembly from the n
 
 ### Assembly Quality Evaluation with BUSCO and Quast
 The Assembly was then evaluated using busco and quast. 
+
