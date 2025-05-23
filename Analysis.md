@@ -16,7 +16,7 @@ Following annotation, the number of genes expressed in each sample was quantifie
 > *Note: PyDESeq2 was used due to library compatibility issues with R on my system.*
 
 ---
-
+Link to Notebook (PyDESeq Analysis): https://colab.research.google.com/drive/1NstBoDjV9tMgLiKHGvFj95n-XfWnHsqp?usp=sharing
 ### MA Plot Analysis
 
 ![MA Plot 1](https://github.com/user-attachments/assets/417a68dc-5d49-40dd-9660-7678a00cc768)  
