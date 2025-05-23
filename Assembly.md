@@ -21,3 +21,19 @@ The short illumina reads were then used to polish the genome assembly from the n
 ### Assembly Quality Evaluation with BUSCO and Quast
 The Assembly was then evaluated using busco and quast. 
 
+|   Result                           | Value | Percentage |
+|------------------------------------|-------|------------|
+|Total BUSCO groups searched         | 425   | -          |
+|Complete BUSCOs (C)                 |     43| 10.1%      |
+|Complete and single-copy BUSCOs (S) |     37| 8.7%       |
+|Complete and duplicated BUSCOs (D)  |     6 | 1.4%       |
+|Fragmented BUSCOs (F)               |      1| 0.2%       |
+|Missing BUSCOs (M)                  |    381| 89.7%      |
+
+C:10.1%[S:8.7%,D:1.4%],F:0.2%,M:89.7%,n:425
+        43      Complete BUSCOs (C)
+        37      Complete and single-copy BUSCOs (S)
+        6       Complete and duplicated BUSCOs (D)
+        1       Fragmented BUSCOs (F)
+        381     Missing BUSCOs (M)
+        425     Total BUSCO groups searched
