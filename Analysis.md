@@ -4,4 +4,4 @@ Before annotation, soft masking was applied to repetitive sequences using the to
 
 ## Structural and Functional Annotation
 
-Structural Annotation was performed using `Braker2`, and Functional annotation was done by using `eggNoMapper`
+Structural Annotation was performed using `Braker2`, and Functional annotation was done by using `eggNOGmapper`
