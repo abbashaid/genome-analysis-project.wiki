@@ -33,3 +33,8 @@ The figures above show **MA plots**, where each point represents a gene. The x-a
 Most genes cluster around the log₂FC = 0 line, indicating **low or no differential expression**. The majority are **not significantly differentially expressed**, as reflected in the summary table below the plot. However, a subset of genes shows significant up- or downregulation.
 
 Interestingly, there are more **downregulated genes** than upregulated ones. Yet, the number of **highly expressed** genes (Log₂FC > 2 or < -2) is roughly equal in both directions. Additionally, moving to the right on the x-axis (higher expression levels), the **variability in log₂FC decreases**, as expected due to more stable expression estimates at higher counts.
+
+## Volcano Plot
+
+![image](https://github.com/user-attachments/assets/c117e044-95ad-4153-89dc-90d4cbf02cef)
+
