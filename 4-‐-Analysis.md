@@ -55,7 +55,7 @@ Simple repeats:       2636       124507 bp    0.73 %
 Low complexity:        599        33075 bp    0.19 %
 ==================================================
 ````
-The 21.78% bases marked show that the genome is relatively compact with low number of repeatition masked is moderate to 
+The 21.78% bases marked show that the genome is relatively compact with low number of repetitions. In the repeats, the LTR content dominates the retroelement content, this is common in many eukaryotes, especially fungi, plants, and some invertebrates. However, over half of the repeat content remain unclassified, this may be due to species specific repeats, degraded elements, or the the custom library used in repeat masker is incomplete.
 
 ## Structural and Functional Annotation
 
