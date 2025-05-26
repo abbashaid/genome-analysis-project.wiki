@@ -4,6 +4,7 @@ Before annotation, **soft masking** was applied to repetitive sequences using **
 
 The following shows the high level summary of repeat masker
 
+````
 ==================================================
 file name: out_polished_assembly.fasta
 sequences:            48
@@ -53,7 +54,7 @@ Satellites:              0            0 bp    0.00 %
 Simple repeats:       2636       124507 bp    0.73 %
 Low complexity:        599        33075 bp    0.19 %
 ==================================================
-
+````
 ---
 
 ## Structural and Functional Annotation
