@@ -55,6 +55,11 @@ Simple repeats:       2636       124507 bp    0.73 %
 Low complexity:        599        33075 bp    0.19 %
 ==================================================
 ````
+
+Plots of analysis through summary:
+![image](https://github.com/user-attachments/assets/fbd1e507-06b0-4bec-be23-2aef446ef3cf)
+![image](https://github.com/user-attachments/assets/78a5f18b-ddbf-4745-80b1-22b45ad58570)
+
 The 21.78% bases marked show that the genome is relatively compact with low number of repetitions. In the repeats, the LTR content dominates the retroelement content, this is common in many eukaryotes, especially fungi, plants, and some invertebrates. However, over half of the repeat content remain unclassified, this may be due to species specific repeats, degraded elements, or the the custom library used in repeat masker might be incomplete. The low levels of DNA transposons, and only specific superfamilies present, might suggest selective retention or recent silencing/loss.
 
 ## Structural and Functional Annotation
