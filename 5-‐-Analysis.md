@@ -89,3 +89,10 @@ Interestingly, there are more **downregulated genes** than upregulated ones. Yet
 ![image](https://github.com/user-attachments/assets/c117e044-95ad-4153-89dc-90d4cbf02cef)
 The x-axis in the volcano plot shows the log fold 2 change (the magnitude of expression difference between the two conditions). The y-axis on the other hand shows the -log10 adjusted p values (statistical significance of the values). The plot shows a significant number of genes with a high expression level. The symmetric distribution of points suggests that the numbers of up- and down-regulated genes are similar, which validates our finding from the previous. However, upregulating genes do appear to have a with higher statistical significance event to its counterpart. Furthermore, the presence of extreme fold changes (±10 log2) indicates some genes show massive expression differences between conditions.
 
+## Heat Map
+![image](https://github.com/user-attachments/assets/c006e281-50de-4c0f-92f1-43f0c63af06d)
+The clustered heatmap of the top 50 most variable genes reveals a clear separation between heat-treated and control samples, indicating strong transcriptional responses to the treatment. The dendrogram shows tight clustering within each group (Heat_treated_1/2/3 and Control_1/2/3), demonstrating good experimental reproducibility and minimal technical variation. Distinct gene expression patterns are visible, with genes consistently upregulated or downregulated in the treatment group compared to controls. This clearly demarcates the expression of stress related proteins in response to heat.
+
+## PCA Plot
+![image](https://github.com/user-attachments/assets/d72a4813-4c14-448d-808a-69fcfbd89581)
+The plot for the PCA in VST transformed count clearly shows a clear seperation of control and heat treated samples. The seperation is alongside PC1 axis which accounts for 61.7% of the variability. The minimal spread within each condition suggests low intra-group variability, reinforcing the reliability of the observed treatment effect.
