@@ -15,7 +15,7 @@ Avg CDS length | ~1398 bp | ~1116 bp | ~1094 bp
 Longest gene | 13,753 bp | 46,305 bp | 46,305 bp
 Gene overlap | 0 | 49 | 47
 
-These results suggest that a small proportion of isoforms is expected in non-model or draft annotations. Suggests conservative gene prediction or limited RNA evidence.
+These results suggest that 8.3% of genes have alternative isoform, a small proportion of isoforms is expected in non-model or draft annotations. Suggests conservative gene prediction or limited RNA evidence. Moreover, the coding sequence length of 1094-1398bp and exon length of 210 bp are typical for eukaryotic genomes. Thus the CDS statististics align with standard expectations for functional genes. Also all the gene sizes listed are biologically possible this partly validates correctness in gene anotation. Furthermore the statistics show that isoforms present but are few, approximately 8% of the genes have more than one transcript. This contrasts real transcriptomes who often have ≥30–50% genes with isoforms. This may be because braker made conservative predictions or the evidence of RNA samples is insufficient.
 
 ## Differential Expression Analysis
 
