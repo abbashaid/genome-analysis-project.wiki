@@ -3,6 +3,7 @@
 RNA sequencing data from **three heat-treated samples** and **three control samples** were mapped to the genome using `hitstat2`. Structural annotation was then performed using `BRAKER2`, while **functional annotation** was carried out with `eggNOG-mapper`.
 
 Through **AGAT** we were able to get metrics for the gene annotations as follows
+
 ´´´´
 --------------------------------------------------------------------------------
 
@@ -188,6 +189,7 @@ Shortest intron into cds part (bp)           41
 Shortest intron into exon part (bp)          41
 Shortest intron into intron part (bp)        4
 ´´´´
+
 ---
 
 ## Differential Expression Analysis
