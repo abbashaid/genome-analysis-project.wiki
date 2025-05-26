@@ -4,8 +4,6 @@ RNA sequencing data from **three heat-treated samples** and **three control samp
 
 Through **AGAT** we were able to get metrics for the gene annotations as follows
 
-<html><body>
-<!--StartFragment--><html><head></head><body>
 Category | Gene Model Output | Transcript Output (+Isoforms) | Without Isoforms (Flat)
 -- | -- | -- | --
 Gene count | 238 | 2950 | 2950
