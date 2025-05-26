@@ -15,7 +15,7 @@ Avg CDS length | ~1398 bp | ~1116 bp | ~1094 bp
 Longest gene | 13,753 bp | 46,305 bp | 46,305 bp
 Gene overlap | 0 | 49 | 47
 
----
+These results suggest that a small proportion of isoforms is expected in non-model or draft annotations. Suggests conservative gene prediction or limited RNA evidence.
 
 ## Differential Expression Analysis
 
