@@ -55,7 +55,7 @@ Simple repeats:       2636       124507 bp    0.73 %
 Low complexity:        599        33075 bp    0.19 %
 ==================================================
 ````
----
+The 21.78% bases marked show that the genome is relatively compact with low number of repeatition masked is moderate to 
 
 ## Structural and Functional Annotation
 
