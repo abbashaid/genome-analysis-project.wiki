@@ -20,6 +20,39 @@ These results suggest that 8.3% of genes have alternative isoform, a small propo
 ## Functional Annotation
 The structurally annotated identified genes were then functionally annotated through the help of `eggNOG-mapper`. It finds the best orthologous genes, with shared ancestory or similar function, from an eggNOG database, a well characterized orthologous groups from thousands of species, to find the biological meaning of our gene.
 
+
+![COG Categories ](https://github.com/user-attachments/assets/07512408-7c28-4b3e-82b7-e30dc7e028e6)
+
+### COG Functional Category Codes
+Code | Functional Category
+-- | --
+A | RNA processing and modification
+B | Chromatin structure and dynamics
+C | Energy production and conversion
+D | Cell cycle control, cell division, chromosome partitioning
+E | Amino acid transport and metabolism
+F | Nucleotide transport and metabolism
+G | Carbohydrate transport and metabolism
+H | Coenzyme transport and metabolism
+I | Lipid transport and metabolism
+J | Translation, ribosomal structure and biogenesis
+K | Transcription
+L | Replication, recombination and repair
+M | Cell wall/membrane/envelope biogenesis
+N | Cell motility
+O | Posttranslational modification, protein turnover, chaperones
+P | Inorganic ion transport and metabolism
+Q | Secondary metabolites biosynthesis, transport and catabolism
+R | General function prediction only
+S | Function unknown
+T | Signal transduction mechanisms
+U | Intracellular trafficking, secretion, and vesicular transport
+V | Defense mechanisms
+W | Extracellular structures
+Y | Nuclear structure
+Z | Cytoskeleton
+- | No COG category assigned
+
 ## Differential Expression Analysis
 
 Following annotation, the number of genes expressed in each sample was quantified using `featureCounts`. Differential expression analysis was then performed using `PyDESeq2`, a Python wrapper for `DESeq2`.  
