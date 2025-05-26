@@ -1,6 +1,6 @@
-## Structural and Functional Annotation
+## Structural Annotation
 
-RNA sequencing data from **three heat-treated samples** and **three control samples** were mapped to the genome using `hitstat2`. Structural annotation was then performed using `BRAKER2`, while **functional annotation** was carried out with `eggNOG-mapper`.
+RNA sequencing data from **three heat-treated samples** and **three control samples** were mapped to the genome using `hitstat2`. Structural annotation was then performed using `BRAKER2`. 
 
 Through **AGAT** we were able to get metrics for the gene annotations as follows
 
@@ -16,6 +16,9 @@ Longest gene | 13,753 bp | 46,305 bp | 46,305 bp
 Gene overlap | 0 | 49 | 47
 
 These results suggest that 8.3% of genes have alternative isoform, a small proportion of isoforms is expected in non-model or draft annotations. Suggests conservative gene prediction or limited RNA evidence. Moreover, the coding sequence length of 1094-1398bp and exon length of 210 bp are typical for eukaryotic genomes. Thus the CDS statististics align with standard expectations for functional genes. Also all the gene sizes listed are biologically possible this partly validates correctness in gene anotation. Furthermore the statistics show that isoforms present but are few, approximately 8% of the genes have more than one transcript. This contrasts real transcriptomes who often have ≥30–50% genes with isoforms. This may be because braker made conservative predictions or the evidence of RNA samples is insufficient.
+
+## Functional Annotation
+The structurally annotated identified genes were then functionally annotated through the help of `eggNOG-mapper`. It finds the best orthologous genes, with shared ancestory or similar function, from an eggNOG database, a well characterized orthologous groups from thousands of species, to find the biological meaning of our gene.
 
 ## Differential Expression Analysis
 
