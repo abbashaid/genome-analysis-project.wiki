@@ -20,6 +20,10 @@ These results suggest that 8.3% of genes have alternative isoform, a small propo
 ## Functional Annotation
 The structurally annotated identified genes were then functionally annotated through the help of `eggNOG-mapper`. It finds the best orthologous genes, with shared ancestory or similar function, from an eggNOG database, a well characterized orthologous groups from thousands of species, to find the biological meaning of our gene.
 
+| Metric | Value |
+| -- | -- |
+| Total Predicted Protein | 1692 |
+
 ### COG Categories distribution
 ![Number of Proteins per COG Category](https://github.com/user-attachments/assets/58bc65b1-a6d5-43f7-ba10-1dbcbe73599d)
 
