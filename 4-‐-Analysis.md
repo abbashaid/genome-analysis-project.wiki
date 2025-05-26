@@ -4,7 +4,7 @@ RNA sequencing data from **three heat-treated samples** and **three control samp
 
 Through **AGAT** we were able to get metrics for the gene annotations as follows
 
-´´´´
+````
 --------------------------------------------------------------------------------
 
 ------------------------------------- mrna -------------------------------------
@@ -188,7 +188,7 @@ Shortest cds piece (bp)                      3
 Shortest intron into cds part (bp)           41
 Shortest intron into exon part (bp)          41
 Shortest intron into intron part (bp)        4
-´´´´
+````
 
 ---
 
