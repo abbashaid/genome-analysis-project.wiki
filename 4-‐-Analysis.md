@@ -20,8 +20,8 @@ These results suggest that 8.3% of genes have alternative isoform, a small propo
 ## Functional Annotation
 The structurally annotated identified genes were then functionally annotated through the help of `eggNOG-mapper`. It finds the best orthologous genes, with shared ancestory or similar function, from an eggNOG database, a well characterized orthologous groups from thousands of species, to find the biological meaning of our gene.
 
-
-![COG Categories ](https://github.com/user-attachments/assets/07512408-7c28-4b3e-82b7-e30dc7e028e6)
+### COG Categories distribution
+![Number of Proteins per COG Category](https://github.com/user-attachments/assets/58bc65b1-a6d5-43f7-ba10-1dbcbe73599d)
 
 ### COG Functional Category Codes
 Code | Functional Category
@@ -53,6 +53,7 @@ Y | Nuclear structure
 Z | Cytoskeleton
 - | No COG category assigned
 
+Based on the distribution we observe that a very large portion of genes have no known specific function, this is to be expected in the novel data for our case. There also appears to be a high presence of protein folding genes, genes involved in active cellular communication and regulatory pathways, and transcription genes, which contribute to gene expression and regulation.
 ## Differential Expression Analysis
 
 Following annotation, the number of genes expressed in each sample was quantified using `featureCounts`. Differential expression analysis was then performed using `PyDESeq2`, a Python wrapper for `DESeq2`.  
