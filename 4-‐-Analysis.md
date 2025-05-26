@@ -56,7 +56,7 @@ Low complexity:        599        33075 bp    0.19 %
 ==================================================
 ````
 
-Plots of analysis through summary:
+### Plots of analysis through summary:
 ![image](https://github.com/user-attachments/assets/fbd1e507-06b0-4bec-be23-2aef446ef3cf)
 ![image](https://github.com/user-attachments/assets/78a5f18b-ddbf-4745-80b1-22b45ad58570)
 
