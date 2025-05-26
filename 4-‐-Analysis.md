@@ -1,6 +1,8 @@
-## Structural Annotation
+## RNA Mapping
+RNA sequencing data from **three heat-treated samples** and **three control samples** were mapped to the genome using `hitstat2`. The sam files output generated were converted to bam format through `samtools`.
 
-RNA sequencing data from **three heat-treated samples** and **three control samples** were mapped to the genome using `hitstat2`. Structural annotation was then performed using `BRAKER2`. 
+## Structural Annotation
+Structural annotation was then performed using `BRAKER2`. 
 
 Through **AGAT** we were able to get metrics for the gene annotations as follows
 
