@@ -1,6 +1,6 @@
 ## Repeat Masking
 
-Before annotation, **soft masking** was applied to repetitive sequences using **RepeatMasker**. This step is crucial because many repetitive elements resemble gene sequences. Without masking, these regions might be misidentified as genes during annotation, leading to erroneous gene predictions.
+Before annotation, **soft masking** was applied to repetitive sequences using **RepeatMasker**. This step is crucial because many repetitive elements resemble gene sequences. Without masking, these regions might be misidentified as genes during annotation, leading to erroneous gene predictions. **Repeat Masker** was applied through a custom library built for detecting repeats that was made by **Repeat Modeler**
 
 ---
 
