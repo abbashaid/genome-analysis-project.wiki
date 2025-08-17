@@ -1,14 +1,14 @@
 ### Nanopore Assembly with Flye
 
-For assembly of the nanopore reads, we used Flye a de novo assembler for long reads.
+For assembly of the nanopore reads, we used Flye, a de novo assembler for long reads.
 
 #### Flye Statistics
 
 |   Variable   |  Value  |
 |--------------|---------| 
 |Total length  | 16931798|
-|Fragments     |       48|
-|Fragments N50 |  2069005|
+|Contigs |       48|
+|Contigs N50 |  2069005|
 |Largest frg   |  4646231|
 |Scaffolds     |        0|
 |Mean coverage |      578|
@@ -44,7 +44,7 @@ The complete busco percentage appears to be really low possibly due to poor qual
 |Scaffold N50        |  2 MB   |
 |Contigs N50         |  2 MB   |
 
-The total length of ~17 Mb appears to be highly small for a plant genome. The scaffold continuity is good but not meaningful if the content is still not complete. The low number of contigs identifies the assembly as contiguous. No percentage gaps present in the assembly implies no scaffolding.
+The total length of ~17 Mb appears to be very small for a plant genome. The scaffold continuity is good, but not meaningful if the content is still not complete. The low number of contigs identifies the assembly as contiguous. No percentage gaps present in the assembly implies no scaffolding.
 
 #### QUAST
 
