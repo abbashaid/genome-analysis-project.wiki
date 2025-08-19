@@ -17,6 +17,8 @@ Avg CDS length | ~1398 bp | ~1116 bp | ~1094 bp
 Longest gene | 13,753 bp | 46,305 bp | 46,305 bp
 Gene overlap | 0 | 49 | 47
 
+The results show a much shorter number of genes annotated than one would expect in a 17 Mb pair chromosome. On inspection, inside the braker2 log files it was found that the disk quota of the shared storage on Uppmax, on which this annotation program was executing, had exceeded and hence had stopped prematurely. Due to shortage of time and delay in noticing this error, through consultation with the TA, its execution was not repeated and the results were used as produced. 
+
 These results suggest that 8.3% of genes have alternative isoform, a small proportion of isoforms is expected in non-model or draft annotations. Suggests conservative gene prediction or limited RNA evidence. Moreover, the coding sequence length of 1094-1398bp and exon length of 210 bp are typical for eukaryotic genomes. Thus the CDS statististics align with standard expectations for functional genes. Also all the gene sizes listed are biologically possible this partly validates correctness in gene anotation. Furthermore the statistics show that isoforms present but are few, approximately 8% of the genes have more than one transcript. This contrasts real transcriptomes who often have ≥30–50% genes with isoforms. This may be because braker made conservative predictions or the evidence of RNA samples is insufficient.
 
 ## Functional Annotation
