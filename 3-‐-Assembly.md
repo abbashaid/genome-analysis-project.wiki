@@ -31,7 +31,7 @@ The Assembly was then evaluated using BUSCO with the Viridiplantae lineage as it
 |Fragmented BUSCOs (F)               |      1| 0.2%       |
 |Missing BUSCOs (M)                  |    381| 89.7%      |
 
-The complete busco percentage appears to be really low, which is to be expected as we are running this experiment only on a single chromosome (Chromosome 3).
+The complete busco percentage appears to be really low, which is to be expected as we are running this experiment only on a single chromosome (Chromosome 3) instead of the entire genome .
 
 ##### Assembly Statistics
 
