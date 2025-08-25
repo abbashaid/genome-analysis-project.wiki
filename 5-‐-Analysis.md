@@ -97,4 +97,5 @@ The clustered heatmap of the top 50 most variable genes reveals a clear separati
 
 ## PCA Plot
 ![image](https://github.com/user-attachments/assets/d72a4813-4c14-448d-808a-69fcfbd89581)
-The plot for the PCA in VST transformed count clearly shows a clear separation of control and heat treated samples alongside PC1 axis, which accounts for 61.7% of the variability. Whereas for PC2, there is not a clear separation between the two groups. In fact, we observe an outlier in the control group alongside PC2. This outlier may be due to random natural variation in under non-heat samples, or may be indicative of some error within the sample. Due to low number of samples, we can not conclusively say what may have caused it.
+
+The plot for the PCA in VST transformed count clearly shows a clear separation of control and heat treated samples alongside PC1 axis, which accounts for 61.7% of the variability. Whereas alongside PC2 axis, there is not a clear separation between the two groups. In fact, we observe an outlier in the control group alongside PC2. This outlier may be due to the natural variation occurring under non-heat samples, or may be indicative of some error within this particular sample. Due to the low number of samples we have for each group, we can not conclusively say either way.
